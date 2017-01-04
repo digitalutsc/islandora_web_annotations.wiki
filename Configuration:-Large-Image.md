@@ -1,0 +1,1 @@
+[Configuration instructions for large image content model and solution pack here.]
