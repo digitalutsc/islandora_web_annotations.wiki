@@ -2,5 +2,5 @@
 * Overview
 * Installation
 * Configuration
-* * Basic Image
-* * Large Image
+    * Basic Image
+    * Large Image
