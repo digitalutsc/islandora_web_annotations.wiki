@@ -1,5 +1,3 @@
-[DRAFT - this page is currently under construction.]
-
 The following discussion assumes you have installed and enabled the required modules [ provide link when README.md is updated].  It provides a basic example of how to add annotation capabilities basic image objects.
  
 ## Creating the context needed by basic_image annotations
@@ -10,11 +8,7 @@ In the Drupal administration interface got to Structure > Context > Assets.   Cl
 ### Adding the Islandora Basic Image Content Model condition
 In the Drupal administration interface got to Structure > Context > Add.  In the name field, provide your context with a name - we will use basic_image.  
 
-[add image]
-
 Under the Conditions heading, in the drop-down box, select "Islandora Content Models".  When you select "Islandora Content Models", you should see a list of content modules under the "Content models to activate this condition".  Check the checkbox with the "Islandora Basic Image Content Model" label.  
-
-[add image]
 
 ### Adding needed CSS as a Reaction
 Under the Reactions heading in the drop-down box, select "CSS from Modules".  You will see a list of paths to CSS assets with checkboxes.  Check the checkboxes for the following paths:
