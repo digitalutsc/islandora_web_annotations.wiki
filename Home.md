@@ -1,5 +1,5 @@
 ## Islandora Web Annotations Documentation Table of Contents
-* Overview
+* [Overview](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md#islandora-web-annotations)
 * [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md)
 * Configuration
     * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Basic-Image)
