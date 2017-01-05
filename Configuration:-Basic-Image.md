@@ -1,3 +1,5 @@
+[DRAFT - this page is currently under construction.]
+
 The following discussion assumes you have installed and enabled the required modules [ provide link when README.md is updated].  It provides a basic example of how to add annotation capabilities basic image objects.
  
 ## Creating the context needed by basic_image annotations
