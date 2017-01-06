@@ -1,28 +1,33 @@
 [DRAFT]
 The following discussion provides steps for basic indexing of annotations in Solr and is meant as a guide.  The example paths are based off of those found in the development VM created by [islandora_vagrant](https://github.com/Islandora-Labs/islandora_vagrant).  Paths on your system may vary depending on your Islandora environment.  As Islandora setup vary, please seek the assistance of your local system administrator and Solr expert on how to best implement indexing of annotations in your local Islandora instance.
 
-
---------
---------
-2 Configure the Solr
-- Copy the xslt 
+1. Copy XSLT file `annotation_solr.xslt` provided with Islandora Web Annotation into the proper location:
 ```
 > cd /var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/
 > cp /var/www/drupal/sites/all/modules/islandora_web_annotations/xsl/annotation_solr.xslt ./
 ```
-- Edit foxmlToSolr.xslt, and add the following line
+
+2. Edit `foxmlToSolr.xslt`, located in `/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/`.  Add the following line at the end of the other `<xsl:include/>` elements:
 ```
+<!-- begin: islandora_web_annotations setup -->
 <xsl:include href="/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/annotation_solr.xslt"/>
+<!-- end: islandora_web_annotations setup -->
 ```
-
-- Edit /usr/local/solr/collection1/conf/schema.xml and add the following dynamicfield:
+3. Edit `/usr/local/solr/collection1/conf/schema.xml` and add the following dynamicField at the end of the other dynamicField elements:
 ```
+<!-- begin: islandora_web_annotations setup -->
 <dynamicField name="annotation_*" type="text" indexed="true" stored="true" multiValued="true"/>
+<!-- end: islandora_web_annotations setup -->
 ```
 
-- Restart the tomcat
+4. Restart the tomcat
+``
+>
+>
+``
 
-3. Create a new annotation.  Search for that annotation in Solr using the PID.  Ensure that the annotation related fields are added: example:
+Verify that 
+4. Create a new annotation.  Search for that annotation in Solr using the PID.  Ensure that the annotation related fields are added: example:
 ```
    <arr name="annotation_title">
       <str>Annotation for islandora%3A218</str>
