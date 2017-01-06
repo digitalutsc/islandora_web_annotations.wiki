@@ -1,6 +1,4 @@
 The following discussion assumes you have installed and enabled the [required modules](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md#requirements).  It provides a basic example of how to add annotation capabilities large image objects.
- 
-## Creating the context needed by large_image annotations
 
 ## Updating OpenSeadragon version
 Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) JS library.  Annotorious does not work with the OpenSeadragon versions less than 1.0. Version 2.0.0 of OpenSeadragon is recommended. Note that this is NOT the recommended version for [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
@@ -9,6 +7,7 @@ Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) 
 2. Download or clone Version 2.0.0. of OpenSeadragon from https://github.com/openseadragon/openseadragon/releases
 3. Move version 2.0.0. of OpenSeadraon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.
 
+## Creating the context needed by large_image annotations
 ### Adding Islandora Web Annotation assets
 In the Drupal administration interface got to Structure > Context > Assets.   Click the Index Module Assets header link, then select the Islandora Web Annotations checkbox.  Click "Save configuration" so that the CSS and JavaScript assets distributed with Islandora Web Annotations will be available to select when configuring reactions in the steps that follow.
 
