@@ -102,7 +102,7 @@ Scroll to the bottom of the page and click save.  On save, you will be brought t
 ### Last Steps
 It is advised that you clear your sites cache (if possible) to insure that all the CSS and JS assets included in the large_image context are properly loaded and served.  
 
-You should now be able to add and view annotations to basic_image content model objects in Islandora.
+You should now be able to add and view annotations to large_image content model objects in Islandora.
 
 
 
