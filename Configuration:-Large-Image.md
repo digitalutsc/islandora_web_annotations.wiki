@@ -1,4 +1,4 @@
-The following discussion assumes you have installed and enabled the required modules [ provide link when README.md is updated].  It provides a basic example of how to add annotation capabilities large image objects.
+The following discussion assumes you have installed and enabled the [required modules](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md#requirements).  It provides a basic example of how to add annotation capabilities large image objects.
  
 ## Creating the context needed by large_image annotations
 
