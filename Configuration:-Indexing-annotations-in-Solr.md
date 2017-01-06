@@ -1,4 +1,7 @@
 [DRAFT]
+The following discussion provides steps for basic indexing of annotations in Solr and is meant as a guide.  The example paths are based off of those found in the development VM created by [islandora_vagrant](https://github.com/Islandora-Labs/islandora_vagrant).  Paths on your system may vary depending on your Islandora environment.  As Islandora setup vary, please seek the assistance of your local system administrator and Solr expert on how to best implement indexing of annotations in your local Islandora instance.
+
+
 --------
 --------
 2 Configure the Solr
