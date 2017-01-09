@@ -6,3 +6,4 @@
     * Configuration for Content Models and Solution Packs
       * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Basic-Image)
       * [Large Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Large-Image)
+      * [Page Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Page-Content)
