@@ -11,7 +11,7 @@ The following discussion provides steps for basic indexing of annotations in Sol
  
  ```
  <!-- begin: islandora_web_annotations setup -->
- <xsl:include href="/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex /islandora_transforms/annotation_solr.xslt"/>
+ <xsl:include href="/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/annotation_solr.xslt"/>
  <!-- end: islandora_web_annotations setup -->
  ```
 3. Edit `/usr/local/solr/collection1/conf/schema.xml` and add the following dynamicField at the end of the other dynamicField elements:
