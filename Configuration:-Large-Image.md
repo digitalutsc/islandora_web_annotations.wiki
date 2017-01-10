@@ -5,7 +5,7 @@ Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) 
 
 1. Backup and remove the old version of OpenSeadragon located at `/var/www/drupal/sites/all/libraries/openseadragon`
 2. Download or clone Version 2.0.0. of OpenSeadragon from https://github.com/openseadragon/openseadragon/releases
-3. Move version 2.0.0. of OpenSeadraon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.
+3. Move version 2.0.0. of OpenSeadragon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.
 
 ## Creating the context needed by large_image annotations
 
