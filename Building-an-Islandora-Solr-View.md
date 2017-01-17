@@ -13,3 +13,4 @@ Islandora Solr: RELS_EXT_hasModel_uri_ms (= "info:fedora/islandora:WADMCModel")
 
 CONTEXTUAL FILTER
 Islandora Solr: annotation_parent (annotation_parent)
+Settings: Use RAW VALUE FROM URL, PATH COMPONENT 3
