@@ -1,4 +1,12 @@
-Creating a Side Block for Annotations
+Creating a Side Block Islandora Solr View for Annotations
+
+Create a View for your annotations. Note that annotations need to be refreshed
+
+Go to STRUCTURE > VIEWS > Islandora Solr View
+
+Create a BLOCK View
+
+Format: HTML List > Ordered List
 
 FIELDS
 
@@ -13,7 +21,11 @@ FILTER CRITERIA
 
 * Islandora Solr: RELS_EXT_hasModel_uri_ms (= "info:fedora/islandora:WADMCModel")
 
+SORT CRITERIA
+
+* Islandora Solr: fgs_createdDate_mdt (fgs_createdDate_mdt) - by Ascending
+
 CONTEXTUAL FILTER
 
 * Islandora Solr: annotation_parent (annotation_parent)
-   * Settings: Use RAW VALUE FROM URL, PATH COMPONENT 3
+   * Settings: Use WHEN THE FILTER VALUE IS NOT IN THE URL> PROVIDE DEFAULT VALUE > TYPE: RAW VALUE FROM URL, PATH COMPONENT: 3
