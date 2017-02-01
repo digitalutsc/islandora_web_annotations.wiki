@@ -7,4 +7,5 @@
       * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Basic-Image)
       * [Large Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Large-Image)
       * [Page Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Page-Content)
+* Using Web Annotations within the Islandora Ecosystem
     * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Working-with-Islandora-Simple-Workflow)
