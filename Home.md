@@ -1,6 +1,6 @@
 ## Islandora Web Annotations Documentation Table of Contents
-* [Overview](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md#islandora-web-annotations)
-* [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md)
+* [Overview](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#islandora-web-annotations)
+* [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md)
 * Configuration
     * [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Indexing-annotations-in-Solr)
     * Configuration for Content Models and Solution Packs
