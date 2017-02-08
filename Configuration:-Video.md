@@ -17,7 +17,7 @@ Click "Save configuration" so that the CSS and JavaScript assets distributed wit
 $context = new stdClass();
 $context->disabled = FALSE; /* Edit this to true to make a default context disabled initially */
 $context->api_version = 3;
-$context->name = 'video4';
+$context->name = 'video_js';
 $context->description = '';
 $context->tag = '';
 $context->conditions = array(
@@ -29,7 +29,6 @@ $context->conditions = array(
      'islandora_collection_membership' => array(
        'islandora:audio_collection' => 'islandora:audio_collection',
        'islandora:video_collection' => 'islandora:video_collection',
-       'islandora:testing1' => 'islandora:testing1',
        'islandora:entity_collection' => 0,
        'islandora:bookCollection' => 0,
        'islandora:sp_disk_image_collection' => 0,
@@ -40,8 +39,10 @@ $context->conditions = array(
        'islandora:sp_basic_image_collection' => 0,
        'islandora:sp_pdf_collection' => 0,
        'ir:citationCollection' => 0,
-       'islandora:kim' => 0,
-       'crudmix:collection' => 0,
+       'islandora:oralhistories_collection' => 0,
+       'test:co1' => 0,
+       'utsc:test' => 0,
+       'tata:test' => 0,
      ),
    ),
  ),
@@ -51,23 +52,24 @@ $context->reactions = array(
    'sites/all/modules/islandora_web_annotations' => array(
      'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css' => 'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css',
      'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css',
-     'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
      'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
      'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
+     'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
    ),
  ),
  'js_module' => array(
    'sites/all/modules/islandora_web_annotations' => array(
+     'sites/all/modules/islandora_web_annotations/lib/js/video.js' => 'sites/all/modules/islandora_web_annotations/lib/js/video.js',
      'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
-     'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
+     'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
+     'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
+     'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
    ),
  ),
  'js_path' => array(
-   'sites/all/modules/islandora_web_annotations/lib/js' => array(
-     'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
+   'sites/all/modules/islandora_web_annotations/lib' => array(),
+   'sites/all/modules/islandora_web_annotations/js' => array(
+     'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
    ),
  ),
 );
