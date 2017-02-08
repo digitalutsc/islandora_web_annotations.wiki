@@ -3,6 +3,7 @@
 * [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#installation)
 * Configuration
     * [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Indexing-annotations-in-Solr)
+    * [Building an Islandora Solr View](https://github.com/digitalutsc/islandora_web_annotations/wiki/Building-an-Islandora-Solr-View)
     * Configuration for Content Models and Solution Packs
       * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Basic-Image)
       * [Large Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Large-Image)
