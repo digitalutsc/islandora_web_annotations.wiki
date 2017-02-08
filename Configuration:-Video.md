@@ -9,6 +9,13 @@ In the Drupal administration interface got to Structure > Context > Assets.   Cl
 ```
 sites/all/modules/islandora_web_annotations/lib/js
 ```
+
+as well as 
+
+```
+sites/all/modules/islandora_web_annotations/js
+```
+
 Click "Save configuration" so that the CSS and JavaScript assets distributed with Islandora Web Annotations will be available to select when configuring reactions in the steps that follow.
 
 ### Adding the Islandora Video/Audio context condition and reactions
