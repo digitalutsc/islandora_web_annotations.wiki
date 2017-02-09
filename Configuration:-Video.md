@@ -28,59 +28,73 @@ $context->name = 'video_js';
 $context->description = '';
 $context->tag = '';
 $context->conditions = array(
- 'islandora_context_condition_collection_member' => array(
-   'values' => array(
-     0 => TRUE,
-   ),
-   'options' => array(
-     'islandora_collection_membership' => array(
-       'islandora:audio_collection' => 'islandora:audio_collection',
-       'islandora:video_collection' => 'islandora:video_collection',
-       'islandora:entity_collection' => 0,
-       'islandora:bookCollection' => 0,
-       'islandora:sp_disk_image_collection' => 0,
-       'islandora:newspaper_collection' => 0,
-       'islandora:compound_collection' => 0,
-       'islandora:sp_large_image_collection' => 0,
-       'islandora:sp_web_archive_collection' => 0,
-       'islandora:sp_basic_image_collection' => 0,
-       'islandora:sp_pdf_collection' => 0,
-       'ir:citationCollection' => 0,
-       'islandora:oralhistories_collection' => 0,
-       'test:co1' => 0,
-       'utsc:test' => 0,
-       'tata:test' => 0,
-     ),
-   ),
- ),
+  'islandora_context_condition_content_models' => array(
+    'values' => array(
+      0 => TRUE,
+    ),
+    'options' => array(
+      'islandora_cmodels' => array(
+        'islandora:sp_videoCModel' => 'islandora:sp_videoCModel',
+        'fedora-system:FedoraObject-3.0' => 0,
+        'fedora-system:ServiceDeployment-3.0' => 0,
+        'fedora-system:ServiceDefinition-3.0' => 0,
+        'fedora-system:ContentModel-3.0' => 0,
+        'islandora:sp_pdf' => 0,
+        'islandora:entityCModel' => 0,
+        'islandora:bookCModel' => 0,
+        'islandora:newspaperCModel' => 0,
+        'islandora:eventCModel' => 0,
+        'islandora:placeCModel' => 0,
+        'islandora:newspaperPageCModel' => 0,
+        'islandora:sp-audioCModel' => 0,
+        'islandora:sp_disk_image' => 0,
+        'islandora:personCModel' => 0,
+        'islandora:pageCModel' => 0,
+        'islandora:newspaperIssueCModel' => 0,
+        'islandora:collectionCModel' => 0,
+        'islandora:sp_basic_image' => 0,
+        'islandora:organizationCModel' => 0,
+        'islandora:sp_web_archive' => 0,
+        'islandora:compoundCModel' => 0,
+        'islandora:sp_large_image_cmodel' => 0,
+        'ir:citationCModel' => 0,
+        'ir:thesisCModel' => 0,
+        'islandora:oralhistoriesCModel' => 0,
+        'islandora:WADMCModel' => 0,
+        'islandora:WADMContainerCModel' => 0,
+      ),
+    ),
+  ),
 );
 $context->reactions = array(
- 'css_module' => array(
-   'sites/all/modules/islandora_web_annotations' => array(
-     'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css' => 'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css',
-     'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css',
-     'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
-     'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
-     'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
-   ),
- ),
- 'js_module' => array(
-   'sites/all/modules/islandora_web_annotations' => array(
-     'sites/all/modules/islandora_web_annotations/lib/js/video.js' => 'sites/all/modules/islandora_web_annotations/lib/js/video.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
-     'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
-   ),
- ),
- 'js_path' => array(
-   'sites/all/modules/islandora_web_annotations/lib' => array(),
-   'sites/all/modules/islandora_web_annotations/js' => array(
-     'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
-   ),
- ),
+  'css_module' => array(
+    'sites/all/modules/islandora_web_annotations' => array(
+      'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css' => 'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
+    ),
+  ),
+  'js_module' => array(
+    'sites/all/modules/islandora_web_annotations' => array(
+      'sites/all/modules/islandora_web_annotations/lib/js/video.js' => 'sites/all/modules/islandora_web_annotations/lib/js/video.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
+    ),
+  ),
+  'js_path' => array(
+    'sites/all/modules/islandora_web_annotations/lib/js' => array(),
+    'sites/all/modules/islandora_web_annotations/lib/css' => array(),
+    'sites/all/modules/islandora_web_annotations/js' => array(
+      'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
+    ),
+  ),
 );
 $context->condition_mode = 0;
+
 ```
 
 ## Known Issues
