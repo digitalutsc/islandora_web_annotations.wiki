@@ -1,5 +1,8 @@
 Creating a Side Block Islandora Solr View for Annotations
 
+EDIT FOR AUTOMATIC IMPORT.
+
+
 Create a View for your annotations. Note that annotations need to be refreshed
 
 Go to STRUCTURE > VIEWS > Islandora Solr View
@@ -29,3 +32,5 @@ CONTEXTUAL FILTER
 
 * Islandora Solr: annotation_parent (annotation_parent)
    * Settings: Use WHEN THE FILTER VALUE IS NOT IN THE URL> PROVIDE DEFAULT VALUE > TYPE: RAW VALUE FROM URL, PATH COMPONENT: 3
+
+Go to Structure > Blocks to enable your block.
