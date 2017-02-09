@@ -34,7 +34,9 @@ $context->conditions = array(
     ),
     'options' => array(
       'islandora_cmodels' => array(
+        'islandora:sp-audioCModel' => 'islandora:sp-audioCModel',
         'islandora:sp_videoCModel' => 'islandora:sp_videoCModel',
+        'islandora:oralhistoriesCModel' => 'islandora:oralhistoriesCModel',
         'fedora-system:FedoraObject-3.0' => 0,
         'fedora-system:ServiceDeployment-3.0' => 0,
         'fedora-system:ServiceDefinition-3.0' => 0,
@@ -46,7 +48,6 @@ $context->conditions = array(
         'islandora:eventCModel' => 0,
         'islandora:placeCModel' => 0,
         'islandora:newspaperPageCModel' => 0,
-        'islandora:sp-audioCModel' => 0,
         'islandora:sp_disk_image' => 0,
         'islandora:personCModel' => 0,
         'islandora:pageCModel' => 0,
@@ -59,7 +60,6 @@ $context->conditions = array(
         'islandora:sp_large_image_cmodel' => 0,
         'ir:citationCModel' => 0,
         'ir:thesisCModel' => 0,
-        'islandora:oralhistoriesCModel' => 0,
         'islandora:WADMCModel' => 0,
         'islandora:WADMContainerCModel' => 0,
       ),
