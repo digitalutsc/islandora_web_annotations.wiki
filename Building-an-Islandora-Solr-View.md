@@ -1,6 +1,7 @@
 Creating a Side Block Islandora Solr View for Annotations
 
 EDIT FOR AUTOMATIC IMPORT.
+MENTION SOLR VIEW DOESN'T UPDATE AUTOMATICALLY
 
 
 Create a View for your annotations. Note that annotations need to be refreshed
