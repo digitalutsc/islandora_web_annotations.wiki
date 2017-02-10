@@ -78,7 +78,6 @@ $context->reactions = array(
   ),
   'js_module' => array(
     'sites/all/modules/islandora_web_annotations' => array(
-      'sites/all/modules/islandora_web_annotations/lib/js/video.js' => 'sites/all/modules/islandora_web_annotations/lib/js/video.js',
       'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
