@@ -46,7 +46,6 @@ In case text fieldType is not available in your setup.  Please add that text fie
         <filter class="solr.RemoveDuplicatesTokenFilterFactory"/>
       </analyzer>
     </fieldType>
-   </fieldType>
 ```
 4. Restart tomcat
  
