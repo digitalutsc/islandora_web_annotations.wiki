@@ -24,27 +24,28 @@ The following discussion provides steps for basic indexing of annotations in Sol
 
 In case text fieldType is not available in your setup.  Please add that text fieldType to types.
 ```
-<fieldType name="text" class="solr.TextField" positionIncrementGap="100">
-     <analyzer type="index">
-       <tokenizer class="solr.WhitespaceTokenizerFactory"/>
-       <!-- in this example, we will only use synonyms at query time
-       <filter class="solr.SynonymFilterFactory" synonyms="index_synonyms.txt" ignoreCase="true" expand="false"/>
-       -->
-       <filter class="solr.StopFilterFactory" ignoreCase="true" words="stopwords.txt"/>
-       <filter class="solr.WordDelimiterFilterFactory" generateWordParts="1" generateNumberParts="1" catenateWords="1" catenateNu$
-       <filter class="solr.LowerCaseFilterFactory"/>
-       <filter class="solr.SnowballPorterFilterFactory" language="English" protected="protwords.txt"/>
-       <filter class="solr.RemoveDuplicatesTokenFilterFactory"/>
-     </analyzer>
-     <analyzer type="query">
-       <tokenizer class="solr.WhitespaceTokenizerFactory"/>
-       <filter class="solr.SynonymFilterFactory" synonyms="synonyms.txt" ignoreCase="true" expand="true"/>
-       <filter class="solr.StopFilterFactory" ignoreCase="true" words="stopwords.txt"/>
-       <filter class="solr.WordDelimiterFilterFactory" generateWordParts="1" generateNumberParts="1" catenateWords="0" catenateNu$
-       <filter class="solr.LowerCaseFilterFactory"/>
-       <filter class="solr.SnowballPorterFilterFactory" language="English" protected="protwords.txt"/>
-       <filter class="solr.RemoveDuplicatesTokenFilterFactory"/>
-     </analyzer>
+    <fieldType name="text" class="solr.TextField" positionIncrementGap="100">
+      <analyzer type="index">
+        <tokenizer class="solr.WhitespaceTokenizerFactory"/>
+        <!-- in this example, we will only use synonyms at query time
+        <filter class="solr.SynonymFilterFactory" synonyms="index_synonyms.txt" ignoreCase="true" expand="false"/>
+        -->
+        <filter class="solr.StopFilterFactory" ignoreCase="true" words="stopwords.txt"/>
+        <filter class="solr.WordDelimiterFilterFactory" generateWordParts="1" generateNumberParts="1" catenateWords="1" catenateNumbers="1" catenateAll="0"/>
+        <filter class="solr.LowerCaseFilterFactory"/>
+        <filter class="solr.SnowballPorterFilterFactory" language="English" protected="protwords.txt"/>
+        <filter class="solr.RemoveDuplicatesTokenFilterFactory"/>
+      </analyzer>
+      <analyzer type="query">
+        <tokenizer class="solr.WhitespaceTokenizerFactory"/>
+        <filter class="solr.SynonymFilterFactory" synonyms="synonyms.txt" ignoreCase="true" expand="true"/>
+        <filter class="solr.StopFilterFactory" ignoreCase="true" words="stopwords.txt"/>
+        <filter class="solr.WordDelimiterFilterFactory" generateWordParts="1" generateNumberParts="1" catenateWords="0" catenateNumbers="0" catenateAll="0"/>
+        <filter class="solr.LowerCaseFilterFactory"/>
+        <filter class="solr.SnowballPorterFilterFactory" language="English" protected="protwords.txt"/>
+        <filter class="solr.RemoveDuplicatesTokenFilterFactory"/>
+      </analyzer>
+    </fieldType>
    </fieldType>
 ```
 4. Restart tomcat
