@@ -1,1 +1,0 @@
-[Stub for permissions documentation.]
