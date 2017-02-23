@@ -17,3 +17,6 @@ The edit own web annotations permission allows a user to edit annotations they h
  
 ### Delete own web annotations 
 The delete own web annotations permission allows a user to delete annotations they have created.  This permission is usually set along with view, create, edit own permissions.
+
+## Use Cases
+### Annotator and Annotation Administrator
