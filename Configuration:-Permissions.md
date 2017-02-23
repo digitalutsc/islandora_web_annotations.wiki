@@ -7,10 +7,11 @@ The View web annotations permission allows a user to load and view annotations a
 The Create web annotations permission allows a user to annotate an object of one of the supported content models.  When giving a user the ability to create web annotations, it is best to also provide view, edit own, and delete own web annotation permissions.
 
 ### Edit any web annotations 
-Edit any web annotations permission is for administrators and others who need the ability to edit the annotations of other users.   When providing the edit any web annotation permission, it is best to consider also providing view, create, edit own, delete any, and delete own permissions based on the use-case. 
+The edit any web annotations permission is for administrators and others who need the ability to edit the annotations of other users.   When providing the edit any web annotation permission, it is best to consider also providing view, create, edit own, delete any, and delete own permissions based on the use-case. 
 
 ### Delete any web annotations
-Delete any web annotations permission allows administrators and others who need the ability to delete annotations delete annotations of other users.  When providing the delete any web annotation permission, it is best to consider also providing view, create, edit own, and delete own permissions based on the use-case.
+The delete any web annotations permission allows administrators and others who need the ability to delete annotations delete annotations of other users.  When providing the delete any web annotation permission, it is best to consider also providing view, create, edit own, and delete own permissions based on the use-case.
 
 ### Edit own web annotations 
+The edit own web annotations allows a user with this permission to edit annotations they have previously created.  This permission is usually set along with view, create, and delete own permissions. 
 ### Delete own web annotations 
