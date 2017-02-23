@@ -19,4 +19,5 @@ The edit own web annotations permission allows a user to edit annotations they h
 The delete own web annotations permission allows a user to delete annotations they have created.  This permission is usually set along with view, create, edit own permissions.
 
 ## Use Cases
-### Annotator and Annotation Administrator
+### Annotator and Annotation Moderator
+One use case is where there is a user that is to administer or moderate annotations created by users with the ability to annotate objects (annotator role).  For the Annotation Moderator role, you would provide all web annotation permissions - this allows a user with this role to edit and delete the annotations created by the users with the annotator role.  The Annotator role would be set up with create, view, edit own, and delete own permissions.  This allows a user with the annotator role to create, edit, and delete their own annotations, but not edit or delete the annotations of other users.   Additionally, depending on the site, you may want to provide anonymous users the ability to view annotations.
