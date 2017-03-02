@@ -80,14 +80,14 @@ $context->reactions = array(
     'sites/all/modules/islandora_web_annotations' => array(
       'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
-      'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
       'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
     ),
   ),
   'js_path' => array(
-    'sites/all/modules/islandora_web_annotations/lib/js' => array(),
-    'sites/all/modules/islandora_web_annotations/lib/css' => array(),
+    'sites/all/modules/islandora_web_annotations/lib' => array(
+      'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
+    ),
     'sites/all/modules/islandora_web_annotations/js' => array(
       'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
     ),
