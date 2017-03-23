@@ -38,3 +38,7 @@ The following are roughly the steps and principles we follow to complete testing
 ## Updating and Contributing to tests
 
 If a new test is created, it should be added to the main testing spreadsheet so that it can be forked and used for new releases of the module.
+
+## Help and Gotchas
+
+For tests that require knowledge of an annotation PID or PID namespace, you will have to make a modification to the default solr block packaged with the module to show annotations and ensure that the block will show the PID for newly created annotations. Using this PID you can directly navigate to the standard Islandora view for the object. 
