@@ -31,7 +31,8 @@ The following are roughly the steps and principles we follow to complete testing
 4. Consider downloading and installing and configuring the [masquerade module](https://www.drupal.org/project/masquerade) to permit switches between test accounts you will create to complete testing.
 5. Create two roles (one for annotators and one for annotationadmin); create at least three users and assign 2 to the annotation role (annotators1 & 2)  and 1 to the annotationadmin role (annotationadmin1). These users will allow you to test annotation permissions and administration functions as outlined in the testing spreadsheet.
 6. Install the release to be tested and configure as per documentation. 
-7. Complete testing spreadsheet, reporting issues as they emerge. Note that a substantial reported issue should halt testing, and that testing should be restarted from the beginning after a fix has been submitted. Substantial issues will be as determined by consensus in the team. 
+7. Ingest test material
+8. Complete testing spreadsheet, reporting issues as they emerge. Note that a substantial reported issue should halt testing, and that testing should be restarted from the beginning after a fix has been submitted. Substantial issues will be as determined by consensus in the team. 
 
 
 ## Updating and Contributing to tests
