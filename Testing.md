@@ -2,11 +2,11 @@
 
 The following document describes the scope of the testing for this module.   These are tests designed to be performed by users and do not reflect the automated code-based testing that has been developed for the module. 
 
-A [spreadsheet](https://docs.google.com/spreadsheets/d/1QjUtGCo7VHdoiuPjXSpK-NV8iN0HweHk9k88eurS1Ow/edit?usp=sharing) is available and open on Google Docs with the tests.
+A [spreadsheet](https://docs.google.com/spreadsheets/d/1QjUtGCo7VHdoiuPjXSpK-NV8iN0HweHk9k88eurS1Ow/edit?usp=sharing) is available and open on Google Docs with the tests. 
 
 ## Scope
 
-Tests are performed on the current and last released version of all supported software. The tests will be performed prior to a release. Testing is not completed for mobile browsers at this time. All tests are performed using [Islandora’s Release VMs.](http://islandora.ca/downloads)
+Tests are performed on the current and last released version of most supported software. The tests will be performed prior to a release. Testing is not completed for mobile browsers at this time. All tests are performed using [Islandora’s Release VMs.](http://islandora.ca/downloads) We test the installation, configuration, permissions and major features of the software using created users (not user1).
 
 ### Drupal Themes
 * Bartik (versions)
@@ -20,3 +20,20 @@ Tests are performed on the current and last released version of all supported so
 * Drupal (versions)
 * Fedora (versions)
 * Islandora (versions)
+
+## Testing Instructions
+
+The following are roughly the steps and principles we follow to complete testing.
+
+1. Download relevant VMs, modules, and browsers
+2. Update the Wiki with the versions of Themes, Browsers, and Islandora you are testing
+3. Copy the [testing spreadsheet](https://docs.google.com/spreadsheets/d/1QjUtGCo7VHdoiuPjXSpK-NV8iN0HweHk9k88eurS1Ow/edit?usp=sharing) and duplicate sheets for different Islandora versions. 
+4. Consider downloading and installing and configuring the [masquerade module](https://www.drupal.org/project/masquerade) to permit switches between test accounts you will create to complete testing.
+5. Create two roles (one for annotators and one for annotationadmin); create at least three users and assign 2 to the annotation role (annotators1 & 2)  and 1 to the annotationadmin role (annotationadmin1). These users will allow you to test annotation permissions and administration functions as outlined in the testing spreadsheet.
+6. Install the release to be tested and configure as per documentation. 
+7. Complete testing spreadsheet, reporting issues as they emerge. Note that a substantial reported issue should halt testing, and that testing should be restarted from the beginning after a fix has been submitted. Substantial issues will be as determined by consensus in the team. 
+
+
+## Updating and Contributing to tests
+
+If a new test is created, it should be added to the main testing spreadsheet so that it can be forked and used for new releases of the module.
