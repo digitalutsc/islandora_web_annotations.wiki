@@ -86,7 +86,7 @@ $context->reactions = array(
     ),
   ),
   'js_path' => array(
-    'sites/all/modules/islandora_web_annotations/lib' => array(
+    'sites/all/modules/islandora_web_annotations/lib/js' => array(
       'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
     ),
     'sites/all/modules/islandora_web_annotations/js' => array(
