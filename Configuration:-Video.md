@@ -74,6 +74,7 @@ $context->reactions = array(
       'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
       'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
       'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
+      'sites/all/modules/islandora_web_annotations/css/video/video.css' => 'sites/all/modules/islandora_web_annotations/css/video/video.css',
     ),
   ),
   'js_module' => array(
