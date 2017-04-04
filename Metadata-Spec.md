@@ -1,6 +1,7 @@
 BASIC IMAGE
 AnnotationContainer - WADMContainerCModel - RDF relationships
 
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:fedora="info:fedora/fedora-system:def/relations-external#" xmlns:fedora-model="info:fedora/fedora-system:def/model#" xmlns:islandora="http://islandora.ca/ontology/relsext#">
   <rdf:Description rdf:about="info:fedora/annotation:1">
     <fedora-model:hasModel rdf:resource="info:fedora/islandora:WADMContainerCModel"></fedora-model:hasModel>
@@ -8,8 +9,11 @@ AnnotationContainer - WADMContainerCModel - RDF relationships
     <fedora:isAnnotationContainerOf rdf:resource="info:fedora/doug-sundseth"></fedora:isAnnotationContainerOf>
   </rdf:Description>
 </rdf:RDF>
+```
 
 AnnotationContainer - WADMContainerCModel - metadata & body
+
+```json
 {
     "@context": [
         "http://www.w3.org/ns/anno.jsonld",
@@ -34,15 +38,18 @@ AnnotationContainer - WADMContainerCModel - metadata & body
         ]
     }
 }
-
+```
 
 Annotation - WADMCModel - WADMSearch indexing
 
+```
 <?xml version="1.0" encoding="utf-8"?>
 <annotation><title>Annotation for doug-sundseth</title><target>doug-sundseth</target><creator>admin</creator><textvalue>3</textvalue></annotation>
+```
 
 Annotation - WADMCModel - RDF relationships
 
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:fedora="info:fedora/fedora-system:def/relations-external#" xmlns:fedora-model="info:fedora/fedora-system:def/model#" xmlns:islandora="http://islandora.ca/ontology/relsext#">
   <rdf:Description rdf:about="info:fedora/annotation:4">
     <fedora-model:hasModel rdf:resource="info:fedora/islandora:WADMCModel"></fedora-model:hasModel>
@@ -50,9 +57,11 @@ Annotation - WADMCModel - RDF relationships
     <fedora:isMemberOfAnnotationContainer rdf:resource="info:fedora/annotation:1"></fedora:isMemberOfAnnotationContainer>
   </rdf:Description>
 </rdf:RDF>
+```
 
 Annotation - WADMCModel - metadata & body
 
+```
 {
     "@context": [
         "http://www.w3.org/ns/anno.jsonld"
@@ -80,7 +89,7 @@ Annotation - WADMCModel - metadata & body
     "creator": "admin",
     "created": "2017-04-03 20:46:23"
 }
-
+```
 
 
 
