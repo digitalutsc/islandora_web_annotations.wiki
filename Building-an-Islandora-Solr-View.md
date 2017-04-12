@@ -29,5 +29,12 @@ CONTEXTUAL FILTER
 
 * Islandora Solr: annotation_parent (annotation_parent)
    * Settings: Use WHEN THE FILTER VALUE IS NOT IN THE URL> PROVIDE DEFAULT VALUE > TYPE: RAW VALUE FROM URL, PATH COMPONENT: 3
+Note: You may need to use a PHP code filter:
+
+```
+$path = current_path();
+$part = explode('/', $path);
+return '"' .$part[2]. '"';
+```
 
 Go to Structure > Blocks to enable your block.
