@@ -24,6 +24,20 @@ The following discussion provides steps for basic indexing of annotations in Sol
  <!-- end: islandora_web_annotations setup -->
  ```
 
+Add this to your field elements:
+```
+<field name="annotation_rangeTimeStart" type="text" indexed="true" stored="true" />
+<field name="annotation_rangeTimeStart_sort" type="double" indexed="true" stored="true" multiValued="false"/>
+ <!-- end: islandora_web_annotations setup -->
+```
+
+Add this to copyField elements:
+```
+ <!-- begin: islandora_web_annotations setup -->
+<copyField source="annotation_rangeTimeStart" dest="annotation_rangeTimeStart_sort"/>
+ <!-- end: islandora_web_annotations setup -->
+```
+
 In case text fieldType is not available in your setup.  Please add that text fieldType to types.
 ```
     <fieldType name="text" class="solr.TextField" positionIncrementGap="100">
