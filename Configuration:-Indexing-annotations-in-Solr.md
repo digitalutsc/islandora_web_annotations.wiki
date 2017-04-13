@@ -19,6 +19,8 @@ The following discussion provides steps for basic indexing of annotations in Sol
  ```
  <!-- begin: islandora_web_annotations setup -->
  <dynamicField name="annotation_*" type="text" indexed="true" stored="true" multiValued="true"/>
+<field name="annotation_rangeTimeStart" type="text" indexed="true" stored="true" />
+<field name="annotation_rangeTimeStart_sort" type="double" indexed="true" stored="true" multiValued="false"/>
  <!-- end: islandora_web_annotations setup -->
  ```
 
