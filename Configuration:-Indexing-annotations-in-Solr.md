@@ -67,9 +67,11 @@ In solrconfig.xml you should see a tag `<str name="qf">` under  <requestHandler 
 
 ```annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1```
 
-[17:16] 
-and then restart tomcat
+so that it might look like this:
 
+```
+<str name="qf">dc.title^5 dc.subject^3 dc.description^3 dc.creator^3 dc.contributor^3 dc.type^1 dc.relation^1 dc.publisher^1 mods_identifier_local_ms^3 ds.WARC_FILTER^1 text_nodes_HOCR_hlt^1 mods_subject_hierarchicalGeographic_region_ms^3 mods_identifier_hdl_mt^3 dc.identifier^3 PID^0.5 catch_all_fields_mt^0.1 annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1</str>
+```
 4. Restart tomcat
  
  ```
