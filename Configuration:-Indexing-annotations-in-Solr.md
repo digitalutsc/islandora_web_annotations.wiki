@@ -62,6 +62,14 @@ In case text fieldType is not available in your setup.  Please add that text fie
       </analyzer>
     </fieldType>
 ```
+
+In solrconfig.xml you should see a tag `<str name="qf">` under  <requestHandler name=“/select” class=“solr.SearchHandler”>. Add:
+
+```annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1```
+
+[17:16] 
+and then restart tomcat
+
 4. Restart tomcat
  
  ```
