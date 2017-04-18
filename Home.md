@@ -9,7 +9,7 @@
       * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Basic-Image)
       * [Large Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Large-Image)
       * [Page Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Page-Content)
-      * [Video, Audio, Oral History](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Video)
+      * [Video, Audio, Oral History](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Video,-Audio,-Oral-History)
 * Using Web Annotations within the Islandora Ecosystem
     * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Working-with-Islandora-Simple-Workflow)
 * [How is this module tested?](https://github.com/digitalutsc/islandora_web_annotations/wiki/Testing)
