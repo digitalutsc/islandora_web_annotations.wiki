@@ -2,7 +2,7 @@
 * [Overview](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#islandora-web-annotations)
 * [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#installation)
 * Configuration
-    * [Setting the required isAnnotationContainerOf Solr field value] https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Setting-the-required-isAnnotationContainerOf-Solr-field-value
+    * [Setting the required isAnnotationContainerOf Solr field value](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Setting-the-required-isAnnotationContainerOf-Solr-field-value)
     * [Annotation permissions](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Permissions)
     * [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Indexing-annotations-in-Solr)
     * [Building an Islandora Solr View](https://github.com/digitalutsc/islandora_web_annotations/wiki/Building-an-Islandora-Solr-View)
