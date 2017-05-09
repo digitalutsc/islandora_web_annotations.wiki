@@ -91,6 +91,7 @@ Under the Reactions heading in the drop-down box, select "JS from Modules".  You
   1. `sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js` 
   2. `sites/all/modules/islandora_web_annotations/js/basic_image/basic_image.js`  
   3. `sites/all/modules/islandora_web_annotations/js/base/base.js`
+  4. `sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js`
 
 Scroll to the bottom of the page and click save.  On save, you will be brought to the list of available contexts.  You should see basic_image in the list.  Should you need to edit or make any other modifications to this context reaction, you can click the edit link.
 
