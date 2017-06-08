@@ -11,6 +11,8 @@
       * [Large Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Large-Image)
       * [Page Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Page-Content)
       * [Video, Audio, Oral History](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Video,-Audio,-Oral-History)
+* Web Annotation User Workflows
+    * [Edge Case Behaviour](https://github.com/digitalutsc/islandora_web_annotations/wiki/Edge-Case-Behaviour)
 * Using Web Annotations within the Islandora Ecosystem
     * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Configuration:-Working-with-Islandora-Simple-Workflow)
 * [How is this module tested?](https://github.com/digitalutsc/islandora_web_annotations/wiki/Testing)
