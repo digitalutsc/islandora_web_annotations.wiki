@@ -22,59 +22,68 @@ $context->name = 'page_content';
 $context->description = '';
 $context->tag = '';
 $context->conditions = array(
- 'islandora_context_condition_content_models' => array(
-   'values' => array(
-     0 => TRUE,
-   ),
-   'options' => array(
-     'islandora_cmodels' => array(
-       'islandora:pageCModel' => 'islandora:pageCModel',
-       'fedora-system:FedoraObject-3.0' => 0,
-       'fedora-system:ServiceDeployment-3.0' => 0,
-       'fedora-system:ServiceDefinition-3.0' => 0,
-       'fedora-system:ContentModel-3.0' => 0,
-       'islandora:sp_pdf' => 0,
-       'islandora:entityCModel' => 0,
-       'islandora:bookCModel' => 0,
-       'islandora:newspaperCModel' => 0,
-       'islandora:eventCModel' => 0,
-       'islandora:placeCModel' => 0,
-       'islandora:sp_web_archive' => 0,
-       'islandora:newspaperPageCModel' => 0,
-       'islandora:sp-audioCModel' => 0,
-       'islandora:sp_disk_image' => 0,
-       'islandora:sp_videoCModel' => 0,
-       'islandora:personCModel' => 0,
-       'islandora:newspaperIssueCModel' => 0,
-       'islandora:collectionCModel' => 0,
-       'islandora:sp_basic_image' => 0,
-       'islandora:organizationCModel' => 0,
-       'islandora:compoundCModel' => 0,
-       'islandora:sp_large_image_cmodel' => 0,
-       'ir:citationCModel' => 0,
-       'ir:thesisCModel' => 0,
-       'islandora:oralhistoriesCModel' => 0,
-       'islandora:WADMCModel' => 0,
-       'islandora:WADMContainerCModel' => 0,
-     ),
-   ),
- ),
+  'islandora_context_condition_content_models' => array(
+    'values' => array(
+      0 => TRUE,
+    ),
+    'options' => array(
+      'islandora_cmodels' => array(
+        'islandora:pageCModel' => 'islandora:pageCModel',
+        'fedora-system:FedoraObject-3.0' => 0,
+        'fedora-system:ServiceDeployment-3.0' => 0,
+        'fedora-system:ServiceDefinition-3.0' => 0,
+        'fedora-system:ContentModel-3.0' => 0,
+        'islandora:sp_pdf' => 0,
+        'islandora:entityCModel' => 0,
+        'islandora:organizationCModel' => 0,
+        'islandora:bookCModel' => 0,
+        'islandora:newspaperCModel' => 0,
+        'islandora:eventCModel' => 0,
+        'islandora:placeCModel' => 0,
+        'islandora:newspaperPageCModel' => 0,
+        'islandora:sp-audioCModel' => 0,
+        'islandora:sp_disk_image' => 0,
+        'islandora:personCModel' => 0,
+        'islandora:sp_videoCModel' => 0,
+        'islandora:newspaperIssueCModel' => 0,
+        'islandora:collectionCModel' => 0,
+        'islandora:sp_basic_image' => 0,
+        'islandora:sp_web_archive' => 0,
+        'islandora:compoundCModel' => 0,
+        'islandora:sp_large_image_cmodel' => 0,
+        'ir:thesisCModel' => 0,
+        'ir:citationCModel' => 0,
+        'islandora:WADMCModel' => 0,
+        'islandora:WADMContainerCModel' => 0,
+      ),
+    ),
+  ),
 );
 $context->reactions = array(
- 'css_module' => array(
-   'sites/all/modules/islandora_web_annotations' => array(
-     'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css' => 'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css',
-     'sites/all/modules/islandora_web_annotations/css/large_image/large_image.css' => 'sites/all/modules/islandora_web_annotations/css/large_image/large_image.css',
-     'sites/all/modules/islandora_web_annotations/css/base/base.css' => 'sites/all/modules/islandora_web_annotations/css/base/base.css',
-   ),
- ),
- 'js_module' => array(
-   'sites/all/modules/islandora_web_annotations' => array(
-     'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js',
-     'sites/all/modules/islandora_web_annotations/js/large_image/large_image.js' => 'sites/all/modules/islandora_web_annotations/js/large_image/large_image.js',
-     'sites/all/modules/islandora_web_annotations/js/base/base.js' => 'sites/all/modules/islandora_web_annotations/js/base/base.js',
-   ),
- ),
+  'block' => array(
+    'blocks' => array(
+      'views-2311609f0bf3cb72feb08a3542345a82' => array(
+        'module' => 'views',
+        'delta' => '2311609f0bf3cb72feb08a3542345a82',
+        'region' => 'content',
+        'weight' => '-10',
+      ),
+    ),
+  ),
+  'css_module' => array(
+    'sites/all/modules/islandora_web_annotations' => array(
+      'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css' => 'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css',
+      'sites/all/modules/islandora_web_annotations/css/large_image/large_image.css' => 'sites/all/modules/islandora_web_annotations/css/large_image/large_image.css',
+      'sites/all/modules/islandora_web_annotations/css/base/base.css' => 'sites/all/modules/islandora_web_annotations/css/base/base.css',
+    ),
+  ),
+  'js_module' => array(
+    'sites/all/modules/islandora_web_annotations' => array(
+      'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js',
+      'sites/all/modules/islandora_web_annotations/js/large_image/large_image.js' => 'sites/all/modules/islandora_web_annotations/js/large_image/large_image.js',
+      'sites/all/modules/islandora_web_annotations/js/base/base.js' => 'sites/all/modules/islandora_web_annotations/js/base/base.js',
+    ),
+  ),
 );
 $context->condition_mode = 0;
 ```
