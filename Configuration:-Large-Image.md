@@ -34,8 +34,8 @@ $context->conditions = array(
         'fedora-system:ServiceDefinition-3.0' => 0,
         'fedora-system:ContentModel-3.0' => 0,
         'islandora:sp_pdf' => 0,
-        'islandora:compoundCModel' => 0,
         'islandora:entityCModel' => 0,
+        'islandora:organizationCModel' => 0,
         'islandora:bookCModel' => 0,
         'islandora:newspaperCModel' => 0,
         'islandora:eventCModel' => 0,
@@ -49,10 +49,10 @@ $context->conditions = array(
         'islandora:collectionCModel' => 0,
         'islandora:pageCModel' => 0,
         'islandora:sp_basic_image' => 0,
-        'islandora:organizationCModel' => 0,
         'islandora:sp_web_archive' => 0,
-        'ir:citationCModel' => 0,
+        'islandora:compoundCModel' => 0,
         'ir:thesisCModel' => 0,
+        'ir:citationCModel' => 0,
         'islandora:WADMCModel' => 0,
         'islandora:WADMContainerCModel' => 0,
       ),
@@ -60,6 +60,16 @@ $context->conditions = array(
   ),
 );
 $context->reactions = array(
+  'block' => array(
+    'blocks' => array(
+      'views-2311609f0bf3cb72feb08a3542345a82' => array(
+        'module' => 'views',
+        'delta' => '2311609f0bf3cb72feb08a3542345a82',
+        'region' => 'content',
+        'weight' => '-10',
+      ),
+    ),
+  ),
   'css_module' => array(
     'sites/all/modules/islandora_web_annotations' => array(
       'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css' => 'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css',
