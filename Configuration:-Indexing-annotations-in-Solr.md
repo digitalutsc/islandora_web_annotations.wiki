@@ -27,13 +27,16 @@ Add this to your field elements:
 <!-- begin: islandora_web_annotations setup -->
 <field name="annotation_rangeTimeStart" type="text" indexed="true" stored="true" />
 <field name="annotation_rangeTimeStart_sort" type="double" indexed="true" stored="true" multiValued="false"/>
+<field name="annotation_value" type="text" indexed="true" stored="true" multiValued="true"/>
+<field name="annotation_value_render" type="text" indexed="true" stored="true" multiValued="false"/>
 <!-- end: islandora_web_annotations setup -->
 ```
 
-Add this to copyField elements:
+Add this to copyField elements above <copyField source="*" dest="catch_all_fields_mt"/>:
 ```
 <!-- begin: islandora_web_annotations setup -->
 <copyField source="annotation_rangeTimeStart" dest="annotation_rangeTimeStart_sort"/>
+<copyField source="annotation_value" dest="annotation_value_render"/>
 <!-- end: islandora_web_annotations setup -->
 ```
 
@@ -65,12 +68,12 @@ In case text fieldType is not available in your setup.  Please add that text fie
 
 In solrconfig.xml you should see a tag `<str name="qf">` under  <requestHandler name=“/select” class=“solr.SearchHandler”>. Add:
 
-```annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1```
+```annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1 annotation_value^1 annotation_value_render^1```
 
 so that it might look like this:
 
 ```
-<str name="qf">dc.title^5 dc.subject^3 dc.description^3 dc.creator^3 dc.contributor^3 dc.type^1 dc.relation^1 dc.publisher^1 mods_identifier_local_ms^3 ds.WARC_FILTER^1 text_nodes_HOCR_hlt^1 mods_subject_hierarchicalGeographic_region_ms^3 mods_identifier_hdl_mt^3 dc.identifier^3 PID^0.5 catch_all_fields_mt^0.1 annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1</str>
+<str name="qf">dc.title^5 dc.subject^3 dc.description^3 dc.creator^3 dc.contributor^3 dc.type^1 dc.relation^1 dc.publisher^1 mods_identifier_local_ms^3 ds.WARC_FILTER^1 text_nodes_HOCR_hlt^1 mods_subject_hierarchicalGeographic_region_ms^3 mods_identifier_hdl_mt^3 dc.identifier^3 PID^0.5 catch_all_fields_mt^0.1 annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1 annotation_value^1 annotation_value_render^1</str>
 ```
 4. Restart tomcat
  
