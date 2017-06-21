@@ -21,3 +21,4 @@
 
 ### Testing
 * [How is this module tested?](https://github.com/digitalutsc/islandora_web_annotations/wiki/Testing)
+* [Metadata Examples](https://github.com/digitalutsc/islandora_web_annotations/wiki/Metadata-Examples)
