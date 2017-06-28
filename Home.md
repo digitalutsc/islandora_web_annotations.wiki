@@ -12,16 +12,25 @@ After installing the required modules, Solr must be modified to permit indexing 
     
 
 ### Configuring Content Models and Solution Packs
+
+Islandora contexts must be set for each content model you wish to enable annotation for. These pages describe the process for each of the following content types.
+
 * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Basic-Image)
 * [Large Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Large-Image)
 * [Page Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Page-Content)
 * [Video, Audio, Oral History](https://github.com/digitalutsc/islandora_web_annotations/wiki/Video,-Audio,-Oral-History)
 
 ### Web Annotation User Workflows
+
+Annotation workflows vary between installations. Enabling your workflow involves setting permissions and being aware of the behaviour when multiple users are creating annotations.
+
 * [Annotation permissions](https://github.com/digitalutsc/islandora_web_annotations/wiki/Annotation-permissions)
 * [Edge Case Behaviour](https://github.com/digitalutsc/islandora_web_annotations/wiki/Edge-Case-Behaviour)
 
 ### Using Web Annotations within the Islandora Ecosystem
+
+The Web Annotation Utility works quite well with the Islandora ecosystem, but the integration is not seamless. Be aware of the following. 
+
 * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Working-with-Islandora-Simple-Workflow)
 
 ### Resources
