@@ -25,4 +25,4 @@ After installing the required modules, Solr must be modified to permit indexing 
 
 ### Resources
 * [How is this module tested?](https://github.com/digitalutsc/islandora_web_annotations/wiki/How-is-this-module-tested%3F)
-* [Datastream Content Examples](https://github.com/digitalutsc/islandora_web_annotations/wiki/Metadata-Examples)
+* [Sample Datastream Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Metadata-Examples)
