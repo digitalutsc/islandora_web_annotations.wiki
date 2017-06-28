@@ -23,6 +23,6 @@ After installing the required modules, Solr must be modified to permit indexing 
 ### Using Web Annotations within the Islandora Ecosystem
 * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Working-with-Islandora-Simple-Workflow)
 
-### Testing
+### Resources
 * [How is this module tested?](https://github.com/digitalutsc/islandora_web_annotations/wiki/How-is-this-module-tested%3F)
-* [Metadata Examples](https://github.com/digitalutsc/islandora_web_annotations/wiki/Metadata-Examples)
+* [Datastream Content Examples](https://github.com/digitalutsc/islandora_web_annotations/wiki/Metadata-Examples)
