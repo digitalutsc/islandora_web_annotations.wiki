@@ -1,4 +1,5 @@
-The following discussion assumes you have installed and enabled the [required modules](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md#requirements).  It provides a basic example of how to add annotation capabilities book objects.
+The following instructions assume you have installed the Web Annotations module and all of its dependencies, and have successfully made the required changes to Solr. It also assumes a working Islandora installation with the Simple Image Solution Pack installed and configured. In these instructions, you will learn to add annotation capabilities to page objects.
+
 
 ## Updating OpenSeadragon version
 Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) JS library.  Annotorious does not work with the OpenSeadragon versions less than 1.0. Version 2.0.0 of OpenSeadragon is recommended. Note that this is NOT the recommended version for [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
