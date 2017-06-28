@@ -1,4 +1,4 @@
-The following discussion provides steps for basic indexing of annotations in Solr and is meant as a guide.  The example paths are based off of those found in the development VM created by [islandora_vagrant](https://github.com/Islandora-Labs/islandora_vagrant).  Paths on your system may vary depending on your Islandora environment.  As Islandora setups vary, please seek the assistance of your local system administrator and Solr expert on how to best implement indexing of annotations in your local Islandora instance.
+The following instructions show you how to index annotations in Solr. It is meant as a guide. The example paths are based on those found in the development VM created by [islandora_vagrant](https://github.com/Islandora-Labs/islandora_vagrant).  Paths on your system may vary depending on your Islandora environment.  As Islandora setups vary, please seek the assistance of your local system administrator and Solr expert on how to best implement indexing of annotations in your local Islandora instance.
 
 1. Copy XSLT file `annotation_solr.xslt` provided with Islandora Web Annotation into the proper location:
 
@@ -92,4 +92,4 @@ so that it might look like this:
     <str>test annotation value</str>
  </arr>
  ```
-6. Alternatively, you can add the annotation related fields to Advanced Search and search it via the Drupal UI.
+6. Alternatively, you can add the annotation related fields to Advanced Search and search via the Drupal UI.
