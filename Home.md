@@ -7,6 +7,7 @@
 After installing the required modules, Solr must be modified to permit indexing and retrieval of annotations and settings need to be reviewed in the administrative interface.
 * [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Indexing-annotations-in-Solr)
 * [Setting the required isAnnotationContainerOf Solr field value](https://github.com/digitalutsc/islandora_web_annotations/wiki/Setting-the-required-isAnnotationContainerOf-Solr-field-value)
+* [Access Control and the Solr Index] (https://github.com/digitalutsc/islandora_web_annotations/wiki/Access-Control-and-the-Solr-Index)
 * [Using the Islandora Solr View Blocks](https://github.com/digitalutsc/islandora_web_annotations/wiki/Using-the-Islandora-Solr-View-Blocks)
     
 
