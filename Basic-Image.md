@@ -1,4 +1,4 @@
-The following discussion assumes you have installed and enabled the [required modules](https://github.com/digitalutsc/islandora_web_annotations/blob/master/README.md#requirements).  It provides a basic example of how to add annotation capabilities basic image objects.
+The following instructions assume you have installed the Web Annotations module and all of its dependencies, and have successfully made the required changes to Solr. It also assumes a working Islandora installation with the Simple Image Solution Pack installed and configured. In these instructions, you will learn to add annotation capabilities to basic image objects.
 
 ## Creating the context needed by basic_image annotations
 
@@ -109,7 +109,7 @@ Scroll to the bottom of the page and click save.  On save, you will be brought t
 ### Last Steps
 It is advised that you clear your sites cache (if possible) to insure that all the CSS and JS assets included in the basic_image context are properly loaded and served.  
 
-You should now be able to add and view annotations to basic_image content model objects in Islandora.
+When you load simple images, if you have the appropriate permissions set, you should now see the buttons for annotation. 
 
 
 
