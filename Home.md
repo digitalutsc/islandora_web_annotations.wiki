@@ -36,7 +36,7 @@ The Web Annotation Utility works quite well with the Islandora ecosystem, but th
 
 ### Resources
 
-These pages may be useful for those considering using the module.
+These pages may be useful for some. 
 
 * [How is this module tested?](https://github.com/digitalutsc/islandora_web_annotations/wiki/How-is-this-module-tested%3F)
 * [Sample Datastream Content](https://github.com/digitalutsc/islandora_web_annotations/wiki/Sample-Datastream-Content)
