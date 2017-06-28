@@ -1,17 +1,22 @@
-BASIC IMAGE
-AnnotationContainer - WADMContainerCModel - RDF relationships
+The following page will give you examples of the types of content created in datastreams by the annotation module. Two types of objects are created: Annotation Container objects, and Annotation objects. Annotation Container objects are associated with an object being annotated. Annotations are associated with the Annotation Container. 
+
+## RDF in the Annotation Container 
+
+Annotation Containers adhering to the annotation container content model (WADMContainerCModel) is associated with the object being annotated through RDF relationships defined in the default RELS-EXT datastream. Here is an example of the RDF datastream for an annotation container, which is associated with a simple image object that is being annotated. 
 
 ```
-<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:fedora="info:fedora/fedora-system:def/relations-external#" xmlns:fedora-model="info:fedora/fedora-system:def/model#" xmlns:islandora="http://islandora.ca/ontology/relsext#">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:fedora="info:fedora/fedora-system:def/relations-            external#" xmlns:fedora-model="info:fedora/fedora-system:def/model#"     xmlns:islandora="http://islandora.ca/ontology/relsext#">
   <rdf:Description rdf:about="info:fedora/annotation:1">
     <fedora-model:hasModel rdf:resource="info:fedora/islandora:WADMContainerCModel"></fedora-model:hasModel>
     <fedora:isMemberOfCollection rdf:resource="info:fedora/islandora:WADMContainerCModel"></fedora:isMemberOfCollection>
     <fedora:isAnnotationContainerOf rdf:resource="info:fedora/doug-sundseth"></fedora:isAnnotationContainerOf>
-  </rdf:Description>
-</rdf:RDF>
+</rdf:Description>
+    </rdf:RDF>
 ```
 
-AnnotationContainer - WADMContainerCModel - metadata & body
+## JSON in the Annotation Container 
+
+JSON in the Annotation Container object (WADM datastream) contains metadata about the container and information about the annotations associated with the container. Here is an example of the JSON datastream for an annotation container.
 
 ```json
 {
@@ -39,12 +44,13 @@ AnnotationContainer - WADMContainerCModel - metadata & body
     }
 }
 ```
+## RDF in Annotations
 
-Annotation - WADMCModel - WADMSearch indexing
+Annotations adhering to the annotation content model (WADMCModel) are associated with the annotation container through RDF relationships defined in the default RELS-EXT datastream. Here is an example of the RDF datastream for an annotation.
 
 ```
-<?xml version="1.0" encoding="utf-8"?>
-<annotation><title>Annotation for doug-sundseth</title><target>doug-sundseth</target><creator>admin</creator><textvalue>3</textvalue></annotation>
+`<?xml version="1.0" encoding="utf-8"?>`
+`<annotation><title>Annotation for doug-sundseth</title><target>doug-sundseth</target><creator>admin</creator><textvalue>3</textvalue></annotation>`
 ```
 
 Annotation - WADMCModel - RDF relationships
