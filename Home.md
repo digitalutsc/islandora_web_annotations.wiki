@@ -29,7 +29,7 @@ Annotation workflows vary between installations. Enabling your workflow involves
 
 ### Using Web Annotations within the Islandora Ecosystem
 
-The Web Annotation Utility works quite well with the Islandora ecosystem, but the integration is not seamless. Be aware of the following. 
+The Web Annotation Utility works quite well with the Islandora ecosystem, but the integration is not seamless. Be aware of the following workarounds. 
 
 * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Working-with-Islandora-Simple-Workflow)
 
