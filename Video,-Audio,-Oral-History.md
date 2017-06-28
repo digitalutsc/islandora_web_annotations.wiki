@@ -1,3 +1,5 @@
+The following instructions assume you have installed the Web Annotations module and all of its dependencies, and have successfully made the required changes to Solr. It also assumes a working Islandora installation with the Simple Image Solution Pack installed and configured. In these instructions, you will learn to add annotation capabilities to video, audio, and oral history objects.
+
 ## Installing the required Video.js version
 * Download and install the following video js library in (drupal/sites/all/libraries/video-js): https://github.com/videojs/video.js/releases/tag/v4.12.14
 * Replace the video.js file with this file https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/lib/js/video.js (Originally from OpenVideoAnnotation library). Open after copying to ensure this is valid js.
