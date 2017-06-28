@@ -16,7 +16,7 @@ Annotation Containers adhering to the annotation container content model (WADMCo
 
 ## JSON in the Annotation Container 
 
-JSON in the Annotation Container object (WADM datastream) contains metadata about the container and information about the annotations associated with the container. Here is an example of the JSON datastream for an annotation container.
+JSON in the Annotation Container object (WADMContainer datastream) contains metadata about the container and information about the annotations associated with the container. Here is an example of the JSON datastream for an annotation container.
 
 ```json
 {
@@ -49,13 +49,6 @@ JSON in the Annotation Container object (WADM datastream) contains metadata abou
 Annotations adhering to the annotation content model (WADMCModel) are associated with the annotation container through RDF relationships defined in the default RELS-EXT datastream. Here is an example of the RDF datastream for an annotation.
 
 ```
-`<?xml version="1.0" encoding="utf-8"?>`
-`<annotation><title>Annotation for doug-sundseth</title><target>doug-sundseth</target><creator>admin</creator><textvalue>3</textvalue></annotation>`
-```
-
-Annotation - WADMCModel - RDF relationships
-
-```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:fedora="info:fedora/fedora-system:def/relations-external#" xmlns:fedora-model="info:fedora/fedora-system:def/model#" xmlns:islandora="http://islandora.ca/ontology/relsext#">
   <rdf:Description rdf:about="info:fedora/annotation:4">
     <fedora-model:hasModel rdf:resource="info:fedora/islandora:WADMCModel"></fedora-model:hasModel>
@@ -64,8 +57,9 @@ Annotation - WADMCModel - RDF relationships
   </rdf:Description>
 </rdf:RDF>
 ```
+## JSON in Annotations
 
-Annotation - WADMCModel - metadata & body
+JSON in Annotations (WADM datastream) contain metadata and the text content of the annotation. Here is an example of the JSON datastream for an annotation.
 
 ```
 {
@@ -96,9 +90,11 @@ Annotation - WADMCModel - metadata & body
     "created": "2017-04-03 20:46:23"
 }
 ```
+## XML in Annotations 
 
+In order to ensure that the content of annotations is properly indexed in Gsearch/Solr, an XML representation of the annotation JSON is created. Here is an example of the XML representation of the content in the JSON datastream.
 
-
-LARGE IMAGE
-
-AUDIO, VIDEO, ORAL HISTORY
+```
+`<?xml version="1.0" encoding="utf-8"?>`
+`<annotation><title>Annotation for doug-sundseth</title><target>doug-sundseth</target><creator>admin</creator><textvalue>3</textvalue></annotation>`
+```
