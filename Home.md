@@ -7,7 +7,7 @@
 After installing the required modules, Solr must be modified to permit indexing and retrieval of annotations and settings need to be reviewed in the administrative interface.
 * [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Indexing-annotations-in-Solr)
 * [Setting the required isAnnotationContainerOf Solr field value](https://github.com/digitalutsc/islandora_web_annotations/wiki/Setting-the-required-isAnnotationContainerOf-Solr-field-value)
-* [Annotation permissions](https://github.com/digitalutsc/islandora_web_annotations/wiki/Annotation-permissions)
+
     
 
 ### Configuring Content Models and Solution Packs
@@ -17,6 +17,7 @@ After installing the required modules, Solr must be modified to permit indexing 
 * [Video, Audio, Oral History](https://github.com/digitalutsc/islandora_web_annotations/wiki/Video,-Audio,-Oral-History)
 * [Using the Islandora Solr View Blocks](https://github.com/digitalutsc/islandora_web_annotations/wiki/Using-the-Islandora-Solr-View-Blocks)
 ### Web Annotation User Workflows
+* [Annotation permissions](https://github.com/digitalutsc/islandora_web_annotations/wiki/Annotation-permissions)
 * [Edge Case Behaviour](https://github.com/digitalutsc/islandora_web_annotations/wiki/Edge-Case-Behaviour)
 
 ### Using Web Annotations within the Islandora Ecosystem
