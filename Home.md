@@ -3,9 +3,12 @@
 * [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#installation)
 
 ### Configuring Solr
+
+After installing the required modules, Solr must be modified to permit indexing and retrieval of annotations and settings need to be reviewed in the administrative interface.
+* [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Indexing-annotations-in-Solr)
 * [Setting the required isAnnotationContainerOf Solr field value](https://github.com/digitalutsc/islandora_web_annotations/wiki/Setting-the-required-isAnnotationContainerOf-Solr-field-value)
 * [Annotation permissions](https://github.com/digitalutsc/islandora_web_annotations/wiki/Annotation-permissions)
-    * [Indexing annotations in Solr](https://github.com/digitalutsc/islandora_web_annotations/wiki/Indexing-annotations-in-Solr)
+    
 
 ### Configuring Content Models and Solution Packs
 * [Basic Image](https://github.com/digitalutsc/islandora_web_annotations/wiki/Basic-Image)
