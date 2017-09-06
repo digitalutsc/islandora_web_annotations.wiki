@@ -32,6 +32,7 @@ Annotation workflows vary between installations. Enabling your workflow involves
 
 The Web Annotation Utility works quite well with the Islandora ecosystem, but the integration is not seamless. Be aware of the following workarounds. 
 
+*[Annotation CRUD Behaviour](https://github.com/digitalutsc/islandora_web_annotations/wiki/Annotation-CRUD-Behaviour)
 * [Working with Islandora Simple Workflow](https://github.com/digitalutsc/islandora_web_annotations/wiki/Working-with-Islandora-Simple-Workflow)
 * [Setting Annotation Namespaces](https://github.com/digitalutsc/islandora_web_annotations/wiki/Setting-Annotation-Namespaces)
 
