@@ -6,7 +6,10 @@ Read
 - Annotation is an object, can be accessed via its own object URL
 
 Update
+- Annotations are typically updated through its parent object. Since annotations are a Fedora object, any updates are versioned.
 
 Delete
-- Deleting the parent object does NOT delete the annotations. Annotations remain in the repository, and in the Annotations Collection
+- The default Annotation Collection is created upon install of the Web Annotations Utility Module in order to easily manage and purge multiple annotations
+- Deleting the parent object does NOT delete the annotations. If a parent object is deleted, the AnnotationContainer and annotations remain in the repository, and in the Annotations Collection
 - As of September 2017, deleting the AnnotationContainer does NOT delete its child annotations. Annotations remain in the repository, and in the Annotations Collection
+- Annotations can be deleted through the parent object. They can also be removed by going to its object URL
