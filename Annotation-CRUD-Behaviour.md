@@ -8,4 +8,5 @@ Read
 Update
 
 Delete
-- Deleting its parent does NOT delete the annotations. Annotations remain in the repository, and in the Annotations Collection
+- Deleting the parent object does NOT delete the annotations. Annotations remain in the repository, and in the Annotations Collection
+- As of September 2017, deleting the AnnotationContainer does NOT delete its child annotations. Annotations remain in the repository, and in the Annotations Collection
