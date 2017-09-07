@@ -15,16 +15,11 @@ The following instructions show you how to index annotations in Solr. It is mean
  <!-- end: islandora_web_annotations setup -->
  ```
 3. Edit `/usr/local/solr/collection1/conf/schema.xml` and add the following dynamicField at the end of the other dynamicField elements:
- 
- ```
- <!-- begin: islandora_web_annotations setup -->
- <dynamicField name="annotation_*" type="text" indexed="true" stored="true" multiValued="true"/>
- <!-- end: islandora_web_annotations setup -->
- ```
 
-Add this to your field elements:
+Add this to end of your field elements (just before </fields> ):
 ```
 <!-- begin: islandora_web_annotations setup -->
+<dynamicField name="annotation_*" type="text" indexed="true" stored="true" multiValued="true"/>
 <field name="annotation_rangeTimeStart" type="text" indexed="true" stored="true" />
 <field name="annotation_rangeTimeStart_sort" type="double" indexed="true" stored="true" multiValued="false"/>
 <field name="annotation_value" type="text" indexed="true" stored="true" multiValued="true"/>
