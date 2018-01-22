@@ -61,7 +61,7 @@ In case text fieldType is not available in your setup.  Please add that text fie
     </fieldType>
 ```
 
-In solrconfig.xml you should see a tag `<str name="qf">` under  <requestHandler name=“/select” class=“solr.SearchHandler”>. Add:
+In solrconfig.xml you should see a tag `<str name="qf">` under  `<requestHandler name=“/select” class=“solr.SearchHandler”>`. Add:
 
 ```annotation_rangeTimeStart^1 annotation_rangeTimeStart_sort^1 annotation_value^1 annotation_value_render^1```
 
