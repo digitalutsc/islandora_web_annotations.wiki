@@ -27,7 +27,7 @@ Add this to end of your field elements (just before `</fields>` ):
 <!-- end: islandora_web_annotations setup -->
 ```
 
-Add this to copyField elements above <copyField source="*" dest="catch_all_fields_mt"/>:
+Add this to copyField elements above `<copyField source="*" dest="catch_all_fields_mt"/>`:
 ```
 <!-- begin: islandora_web_annotations setup -->
 <copyField source="annotation_rangeTimeStart" dest="annotation_rangeTimeStart_sort"/>
