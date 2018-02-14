@@ -19,3 +19,10 @@ These views can be modified by going to /admin/structure/views.
 Using Islandora Context, different views display based on what content model is being used. These contexts can be modified to suit your use case.
 
 Note: Unlike the default annotation javascript display provided with the module for use with image annotations, when an annotation is added or updated, the page must be refreshed for the new annotation to appear in the Solr View Block.
+
+** Troubleshooting **
+
+- If your views have broken/missing handler
+   - Stop and start tomcat7 to restart Solr
+   - Flush all caches
+   - Create an annotation first to index the annotation_ fields
