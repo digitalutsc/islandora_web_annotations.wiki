@@ -22,7 +22,7 @@ Click "Save configuration" so that the CSS and JavaScript assets distributed wit
 
 ### Adding the Islandora Video/Audio context condition and reactions
 
-```
+```php
 $context = new stdClass();
 $context->disabled = FALSE; /* Edit this to true to make a default context disabled initially */
 $context->api_version = 3;
@@ -40,15 +40,15 @@ $context->conditions = array(
         'islandora:sp_videoCModel' => 'islandora:sp_videoCModel',
         'islandora:oralhistoriesCModel' => 'islandora:oralhistoriesCModel',
         'fedora-system:FedoraObject-3.0' => 0,
-        'fedora-system:ServiceDeployment-3.0' => 0,
         'fedora-system:ServiceDefinition-3.0' => 0,
         'fedora-system:ContentModel-3.0' => 0,
+        'fedora-system:ServiceDeployment-3.0' => 0,
+        'islandora:compoundCModel' => 0,
         'islandora:sp_pdf' => 0,
         'islandora:entityCModel' => 0,
-        'islandora:organizationCModel' => 0,
+        'islandora:eventCModel' => 0,
         'islandora:bookCModel' => 0,
         'islandora:newspaperCModel' => 0,
-        'islandora:eventCModel' => 0,
         'islandora:placeCModel' => 0,
         'islandora:newspaperPageCModel' => 0,
         'islandora:sp_disk_image' => 0,
@@ -57,11 +57,11 @@ $context->conditions = array(
         'islandora:collectionCModel' => 0,
         'islandora:pageCModel' => 0,
         'islandora:sp_basic_image' => 0,
+        'islandora:organizationCModel' => 0,
         'islandora:sp_web_archive' => 0,
-        'islandora:compoundCModel' => 0,
         'islandora:sp_large_image_cmodel' => 0,
-        'ir:thesisCModel' => 0,
         'ir:citationCModel' => 0,
+        'ir:thesisCModel' => 0,
         'islandora:WADMCModel' => 0,
         'islandora:WADMContainerCModel' => 0,
       ),
@@ -80,33 +80,30 @@ $context->reactions = array(
     ),
   ),
   'css_module' => array(
+    'sites/all/modules/islandora_solution_pack_oralhistories' => array(),
     'sites/all/modules/islandora_web_annotations' => array(
+      'sites/all/modules/islandora_web_annotations/css/video/video.css' => 'sites/all/modules/islandora_web_annotations/css/video/video.css',
       'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css' => 'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
       'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css',
       'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
-      'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
       'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
-      'sites/all/modules/islandora_web_annotations/css/video/video.css' => 'sites/all/modules/islandora_web_annotations/css/video/video.css',
     ),
   ),
   'js_module' => array(
+    'sites/all/modules/islandora_solution_pack_oralhistories' => array(),
     'sites/all/modules/islandora_web_annotations' => array(
+      'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
       'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
-      'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js' => 'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js',
       'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js' => 'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
       'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
     ),
   ),
-  'js_path' => array(
-    'sites/all/modules/islandora_web_annotations/lib/js' => array(
-      'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
-    ),
-    'sites/all/modules/islandora_web_annotations/js' => array(
-      'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
-    ),
-  ),
 );
 $context->condition_mode = 0;
+
 
 ```
