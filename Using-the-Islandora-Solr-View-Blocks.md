@@ -20,7 +20,7 @@ Using Islandora Context, different views display based on what content model is 
 
 Note: Unlike the default annotation javascript display provided with the module for use with image annotations, when an annotation is added or updated, the page must be refreshed for the new annotation to appear in the Solr View Block.
 
-** Troubleshooting **
+**Troubleshooting**
 
 - If your views have broken/missing handler
    - Stop and start tomcat7 to restart Solr
