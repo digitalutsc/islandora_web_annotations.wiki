@@ -1,20 +1,5 @@
-The following instructions assume you have installed the Web Annotations module and all of its dependencies, and have successfully made the required changes to Solr. It also assumes a working Islandora installation with the Simple Image Solution Pack installed and configured. In these instructions, you will learn to add annotation capabilities to page objects.
+Please follow the instructions for Large Image annotations [here](https://github.com/digitalutsc/islandora_web_annotations/wiki/Large-Image).  Instead of applying the large image context, please use the context below:
 
-
-## Updating OpenSeadragon version
-Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) JS library.  Annotorious does not work with the OpenSeadragon versions less than 1.0. Version 2.0.0 of OpenSeadragon is recommended. Note that this is NOT the recommended version for [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
-
-1. Backup and remove the old version of OpenSeadragon located at `/var/www/drupal/sites/all/libraries/openseadragon`
-2. Download or clone Version 2.0.0. of OpenSeadragon from https://github.com/openseadragon/openseadragon/releases
-3. Move version 2.0.0. of OpenSeadraon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.
-
-## Creating the context needed for Page Content annotations
-
-### Adding Islandora Web Annotation assets
-In the Drupal administration interface got to Structure > Context > Assets.   Click the Index Module Assets header link, then select the Islandora Web Annotations checkbox.  Click "Save configuration" so that the CSS and JavaScript assets distributed with Islandora Web Annotations will be available to select when configuring reactions in the steps that follow.
-
-### Adding the Islandora Page Content context condition and reactions: Method 1
-Go to Structure > Context > Import.  Copy the code below and past into the "Context code" box.
 ```
 $context = new stdClass();
 $context->disabled = FALSE; /* Edit this to true to make a default context disabled initially */
@@ -65,32 +50,3 @@ $context->reactions = array(
 $context->condition_mode = 0;
 
 ```
-Press continue.  The necessary conditions and reactions (as listed in method 2) should not be set.
-
-### Adding the Islandora Page Content context condition and reactions: Method 2
-#### Adding the Islandora Page Content Content Model condition
-In the Drupal administration interface got to Structure > Context > Add.  In the name field, provide your context with a name - we will use page_content.  
-
-Under the Conditions heading, in the drop-down box, select "Islandora Content Models".  When you select "Islandora Content Models", you should see a list of content modules under the "Content models to activate this condition".  Check the checkbox with the "Islandora Page Content Model " label.  
-
-#### Adding needed CSS as a Reaction
-Under the Reactions heading in the drop-down box, select "CSS from Modules".  You will see a list of paths to CSS assets with checkboxes.  Check the checkboxes for the following paths:
-  1. `sites/all/modules/islandora_web_annotations/lib/css/annotorious.css` 
-  2. `sites/all/modules/islandora_web_annotations/css/large_image/large_image.css`  
-  3. `sites/all/modules/islandora_web_annotations/css/base/base.css`
-
-#### Adding needed JS as a Reaction
-Under the Reactions heading in the drop-down box, select "JS from Modules".  You will see a list of paths to JS assets with checkboxes.  Check the checkboxes for the following paths:
-  1. `sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js` 
-  2. `sites/all/modules/islandora_web_annotations/js/large_image/large_image.js`  
-  3. `sites/all/modules/islandora_web_annotations/js/base/base.js`
-
-Scroll to the bottom of the page and click save.  On save, you will be brought to the list of available contexts.  You should see page_content in the list.  Should you need to edit or make any other modifications to this context reaction, you can click the edit link.
-
-### Last Steps
-It is advised that you clear your sites cache (if possible) to insure that all the CSS and JS assets included in the large_image context are properly loaded and served.  
-
-You should now be able to add and view annotations to page_content content model objects in Islandora.
-
-
-
