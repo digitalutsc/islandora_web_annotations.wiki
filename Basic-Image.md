@@ -23,32 +23,6 @@ $context->conditions = array(
     'options' => array(
       'islandora_cmodels' => array(
         'islandora:sp_basic_image' => 'islandora:sp_basic_image',
-        'fedora-system:FedoraObject-3.0' => 0,
-        'fedora-system:ServiceDeployment-3.0' => 0,
-        'fedora-system:ServiceDefinition-3.0' => 0,
-        'fedora-system:ContentModel-3.0' => 0,
-        'islandora:sp_pdf' => 0,
-        'islandora:entityCModel' => 0,
-        'islandora:organizationCModel' => 0,
-        'islandora:bookCModel' => 0,
-        'islandora:newspaperCModel' => 0,
-        'islandora:eventCModel' => 0,
-        'islandora:placeCModel' => 0,
-        'islandora:newspaperPageCModel' => 0,
-        'islandora:sp-audioCModel' => 0,
-        'islandora:sp_disk_image' => 0,
-        'islandora:personCModel' => 0,
-        'islandora:sp_videoCModel' => 0,
-        'islandora:newspaperIssueCModel' => 0,
-        'islandora:collectionCModel' => 0,
-        'islandora:pageCModel' => 0,
-        'islandora:sp_web_archive' => 0,
-        'islandora:compoundCModel' => 0,
-        'islandora:sp_large_image_cmodel' => 0,
-        'ir:thesisCModel' => 0,
-        'ir:citationCModel' => 0,
-        'islandora:WADMCModel' => 0,
-        'islandora:WADMContainerCModel' => 0,
       ),
     ),
   ),
@@ -66,22 +40,22 @@ $context->reactions = array(
   ),
   'css_module' => array(
     'sites/all/modules/islandora_web_annotations' => array(
-      'sites/all/modules/islandora_web_annotations/lib/css/annotorious.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotorious.css',
       'sites/all/modules/islandora_web_annotations/css/base/base.css' => 'sites/all/modules/islandora_web_annotations/css/base/base.css',
       'sites/all/modules/islandora_web_annotations/css/basic_image/basic_image.css' => 'sites/all/modules/islandora_web_annotations/css/basic_image/basic_image.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css' => 'sites/all/modules/islandora_web_annotations/lib/css/theme-dark/annotorious-dark.css',
     ),
   ),
   'js_module' => array(
     'sites/all/modules/islandora_web_annotations' => array(
-      'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js' => 'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js',
-      'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js',
       'sites/all/modules/islandora_web_annotations/js/base/base.js' => 'sites/all/modules/islandora_web_annotations/js/base/base.js',
       'sites/all/modules/islandora_web_annotations/js/basic_image/basic_image.js' => 'sites/all/modules/islandora_web_annotations/js/basic_image/basic_image.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/tinymce/js/tinymce/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce/js/tinymce/tinymce.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js' => 'sites/all/modules/islandora_web_annotations/lib/js/jquery.blockUI.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotorious.min.js',
     ),
   ),
 );
 $context->condition_mode = 0;
-
 ```
 
 ### Adding the Islandora Basic Image context condition and reactions: Method 2
