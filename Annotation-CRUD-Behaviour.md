@@ -1,5 +1,6 @@
 Create
 - Annotation isMemberOf Annotation Collections (PID is islandora:annotations_collection)
+- AnnotationContainer isMemberOf Annotation Collections (PID is islandora:annotations_collection)
 
 Read
 - Annotation is typically viewed through its parent object (an audio, video, basic image, large image, or page object)
