@@ -107,3 +107,5 @@ $context->condition_mode = 0;
 
 
 ```
+## Making adjustments to the closed captions position
+If you have the `Enable captions/subtitles display` configuration option checked, you may notice that the closed captions appear at the top the video or audio player rather than the bottom.  To make the closed captions appear at the bottom of the media player, you will need to edit the context above and uncheck `sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css` from the 'CSS from Modules' in the Reactions section of the context edit form and then save.  There is a known issue where long captions may extend beyond the media player when unchecking `sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css` from the 'CSS from Modules' in the context.
