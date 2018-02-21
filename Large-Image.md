@@ -4,15 +4,16 @@ The following instructions assume you have installed the Web Annotations module 
 
 
 ## Updating OpenSeadragon version
+
+### 7.x.-1.10
+* Please get the dev version of the [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
+
 ### 7.x.-1.9 or before
 Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) JS library.  Annotorious does not work with the OpenSeadragon versions less than 1.0. Version 2.0.0 of OpenSeadragon is recommended. Note that this is NOT the recommended version for [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
 
 1. Backup and remove the old version of OpenSeadragon located at `/var/www/drupal/sites/all/libraries/openseadragon`
 2. Download or clone [Version 2.0.0. of OpenSeadragon](https://github.com/openseadragon/openseadragon/releases/tag/v2.0.0) from https://github.com/openseadragon/openseadragon/releases
-3. Move version 2.0.0. of OpenSeadragon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.
-
-### 7.x.-1.10
-* Please get the dev version of the [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.  
+3. Move version 2.0.0. of OpenSeadragon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.  
 
 ## Creating the context needed by large_image annotations
 
