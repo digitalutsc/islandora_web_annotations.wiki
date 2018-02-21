@@ -1,4 +1,4 @@
-### Islandora Web Annotations Documentation Table of Contents - Release 7.x - 1.9
+### Islandora Web Annotations Documentation Table of Contents - Release 7.x - 1.10
 * [Overview](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#islandora-web-annotations)
 * [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#installation)
 * [Release Page](https://github.com/digitalutsc/islandora_web_annotations/releases)
