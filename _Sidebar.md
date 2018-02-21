@@ -9,6 +9,7 @@
 * [Setting the required Solr field value](https://github.com/digitalutsc/islandora_web_annotations/wiki/Setting-the-required-Solr-field-value)
 * [Access Control and the Solr Index](https://github.com/digitalutsc/islandora_web_annotations/wiki/Access-Control-and-the-Solr-Index)
 * [Using the Islandora Solr View Blocks](https://github.com/digitalutsc/islandora_web_annotations/wiki/Using-the-Islandora-Solr-View-Blocks)
+* [Navigating to a Video or Audio Annotation's Segment from Solr Search Results](https://github.com/digitalutsc/islandora_web_annotations/wiki/How-to-Play-an-Audio-or-Video-Segment-when-Clicking-an-Annotation-in-Solr-Search) (Optional)
     
 
 ### Configuring Content Models and Solution Packs
