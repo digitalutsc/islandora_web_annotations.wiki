@@ -1,4 +1,4 @@
-### [Islandora Web Annotations Documentation 7.x - 1.9 Home](https://github.com/digitalutsc/islandora_web_annotations/wiki)
+### [Islandora Web Annotations Documentation 7.x - 1.10 Home](https://github.com/digitalutsc/islandora_web_annotations/wiki)
 
 * [Overview](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#islandora-web-annotations)
 * [Installation](https://github.com/digitalutsc/islandora_web_annotations/blob/7.x/README.md#installation)
