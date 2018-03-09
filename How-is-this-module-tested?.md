@@ -14,7 +14,9 @@ Tests are performed on the current and last released version of most supported s
 
 ### Browsers
 * Firefox 
-* Chrome 
+* Chrome
+
+Notes: We support viewing annotations in Edge, but not editing. We do not support Internet Explorer
 
 ### Islandora
 * Drupal 
