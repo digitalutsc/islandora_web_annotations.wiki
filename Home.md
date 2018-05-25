@@ -46,4 +46,4 @@ These pages may be useful for some.
 * [IslandoraCon Presentation](https://tspace.library.utoronto.ca/handle/1807/76732)
 
 ### Known Issues
-* If 'Aggregate JavaScript files.' option is selected in 'admin/config/development/performance', it causes the video annotations not work. ([issue#255](https://github.com/digitalutsc/islandora_web_annotations/issues/255))
+* If `Aggregate JavaScript files.` option is selected in `admin/config/development/performance`, it causes the video annotations not work. ([issue#255](https://github.com/digitalutsc/islandora_web_annotations/issues/255))
