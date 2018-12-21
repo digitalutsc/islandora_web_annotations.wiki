@@ -1,20 +1,5 @@
 The following instructions assume you have installed the Web Annotations module and all of its dependencies, and have successfully made the required changes to Solr. It also assumes a working Islandora installation with the Simple Image Solution Pack installed and configured. In these instructions, you will learn to add annotation capabilities to large image objects.
 
-
-
-
-## Updating OpenSeadragon version
-
-### 7.x.-1.10
-* Please get the dev version of the [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
-
-### 7.x.-1.9 or before
-Islandora Web Annotations uses the [Annotorious](http://annotorious.github.io/) JS library.  Annotorious does not work with the OpenSeadragon versions less than 1.0. Version 2.0.0 of OpenSeadragon is recommended. Note that this is NOT the recommended version for [islandora_openseadragon](https://github.com/Islandora/islandora_openseadragon) module.
-
-1. Backup and remove the old version of OpenSeadragon located at `/var/www/drupal/sites/all/libraries/openseadragon`
-2. Download or clone [Version 2.0.0. of OpenSeadragon](https://github.com/openseadragon/openseadragon/releases/tag/v2.0.0) from https://github.com/openseadragon/openseadragon/releases
-3. Move version 2.0.0. of OpenSeadragon `/var/www/drupal/sites/all/libraries/openseadragon` - note that the folder name and path must be the same as the older version that you removed.  
-
 ## Creating the context needed by large_image annotations
 
 ### Adding Islandora Web Annotation assets
